@@ -34,6 +34,11 @@ data/
 # Environment
 .env
 .env.local
+
+# Distribution artifacts
+polyglot-path-*.zip
+polyglot-path-*.bundle
+
 data/
 *.db
 *.db-journal
